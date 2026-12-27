@@ -1,0 +1,23 @@
+{
+    "_comment": "Caelestia Mawaqit config. Copy to ~/.config/caelestia/mawaqit.json and edit. The shell picks up changes automatically.",
+    "city": "London",
+    "country": "UK",
+    "method": "3",
+    "school": "0",
+    "hijriDayOffset": 0,
+    "fajrAngle": "",
+    "ishaAngle": "",
+    "twelveHourFormat": false,
+    "showNotifications": true,
+    "playAzan": false,
+    "azanPath": "~/.config/caelestia/mawaqit-azan.mp3",
+    "tune": false,
+    "tuneFajr": 0,
+    "tuneDhuhr": 0,
+    "tuneAsr": 0,
+    "tuneMaghrib": 0,
+    "tuneIsha": 0,
+    "fontFamily": "",
+    "arabicFontFamily": "",
+    "collapsed": false
+}
